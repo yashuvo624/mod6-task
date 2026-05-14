@@ -1,15 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Assignment Page</title>
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
 </head>
+<body align="center">
+<h1 style="text-align: center;">Sign Up Form</h1>
+<hr>
+<label for="user">Name:</label>
+<input type="text" id="user"placeholder="name">
+<br>
+<label for="email">Email:</label>
+<input type="email" id="email" name="useremail" placeholder="email" required>
+<br>
+<label for="password">Password:</label>
+<input type="password" id="password" name="uner password" placeholder="password"required>
+    <br>
+    <label for="phone">Phone:</label> 
+   <select name="code">
+    <option value="+880">+880</option>
+    <option value="+990">+990</option>
+    <option value="+110">+110</option>
+   </select>
+   <input type="number" id="phone" name="user number" placeholder="phone number"required>
+   <br>
+   <label for="Country">Country:</label>
+   <input list="con">
+   <datalist id="con">
+    <option value="Bangladesh">Bangladesh</option>
+    <option value="india">india</option>
+    <option value="Candda">Candda</option>
+   </datalist>
+   <br>
 
-<body>
-    <h1>This is the assignment branch</h1>
-    <p>Module 6 assignment requirement fulfilled.</p>
+   Gender:
+  
+   <input type="radio" id="gnd1" name="Gender">
+   <label for="gnd1">Male</label>
+   <input type="radio" id="gnd2" name="Gender">
+   <label for="gnd2">Female</label>
+   <br>
+   <label for="date"> Date Of Birth</label>
+   <input type="date" id="date" name="dob">
+   <br>
+   <label for="time">Time:</label>
+   <input type="time" id="time" name="tm">
+<br>
+<label for="color">Color:</label>
+<input type="color" id="color" name="col">
+<br>
+<label for="file">Choose Photo:</label>
+<input type="file" id="file" name="fd">
+<br>.
+<input type="checkbox" id="vehiclal1" name="vd">
+<label for="vehiclal1">I have car</label>
+<input type="checkbox" id="vehiclal2" name="vd">
+<label for="vehiclal2">I have Bike</label>
+<br>
+<textarea name="Comment" cols="30" rows="10" placeholder="Comment here"></textarea>
+<br>
+<input type="submit" value="send">
+<input type="reset">
 </body>
-
 </html>
